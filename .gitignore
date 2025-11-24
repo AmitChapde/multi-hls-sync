@@ -1,0 +1,6 @@
+streams/*
+node_modules/
+react-dashboard/node_modules/
+*.log
+.DS_Store
+.vercel
